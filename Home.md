@@ -2,7 +2,7 @@ Welcome to the budget-cut wiki!
 
 [Repo](../)
 
-[README](../#README.md)
+[README](../#readme)
 
 TS & React Application Template
 ===
